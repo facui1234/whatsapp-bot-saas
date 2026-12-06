@@ -1,0 +1,1046 @@
+{
+  "voz": "es-AR-ElenaNeural",
+  "pausa": 0.15,
+  "totalSegundos": 80.784,
+  "extraNormal": 5,
+  "frases": [
+    {
+      "id": 1,
+      "tipo": "gancho",
+      "fecha": "ÚLTIMO MES",
+      "texto": "La empresa de los chips de la inteligencia artificial tuvo un mes de LOCOS. Te lo resumo en un minuto.",
+      "archivo": "voz/01.mp3",
+      "duracion": 6.384,
+      "rate": 12,
+      "pitch": 3,
+      "palabrasEdge": [
+        {
+          "texto": "La",
+          "inicio": 0.094625,
+          "fin": 0.217375
+        },
+        {
+          "texto": "empresa",
+          "inicio": 0.217416,
+          "fin": 0.563416
+        },
+        {
+          "texto": "de",
+          "inicio": 0.630375,
+          "fin": 0.630375
+        },
+        {
+          "texto": "los",
+          "inicio": 0.663833,
+          "fin": 0.786583
+        },
+        {
+          "texto": "chips",
+          "inicio": 0.842416,
+          "fin": 1.054457
+        },
+        {
+          "texto": "de",
+          "inicio": 1.087958,
+          "fin": 1.143749
+        },
+        {
+          "texto": "la",
+          "inicio": 1.17725,
+          "fin": 1.221875
+        },
+        {
+          "texto": "inteligencia",
+          "inicio": 1.244208,
+          "fin": 1.813374
+        },
+        {
+          "texto": "artificial",
+          "inicio": 1.813375,
+          "fin": 2.349083
+        },
+        {
+          "texto": "tuvo",
+          "inicio": 2.416083,
+          "fin": 2.594666
+        },
+        {
+          "texto": "un",
+          "inicio": 2.605791,
+          "fin": 2.672749
+        },
+        {
+          "texto": "mes",
+          "inicio": 2.683916,
+          "fin": 2.840166
+        },
+        {
+          "texto": "de",
+          "inicio": 2.851333,
+          "fin": 2.907124
+        },
+        {
+          "texto": "LOCOS",
+          "inicio": 2.940625,
+          "fin": 3.387041
+        },
+        {
+          "texto": "Te",
+          "inicio": 4.21875,
+          "fin": 4.319208
+        },
+        {
+          "texto": "lo",
+          "inicio": 4.363833,
+          "fin": 4.453124
+        },
+        {
+          "texto": "resumo",
+          "inicio": 4.486625,
+          "fin": 4.866083
+        },
+        {
+          "texto": "en",
+          "inicio": 4.87725,
+          "fin": 4.944208
+        },
+        {
+          "texto": "un",
+          "inicio": 4.9665,
+          "fin": 5.033458
+        },
+        {
+          "texto": "minuto",
+          "inicio": 5.0335,
+          "fin": 5.491083
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "tipo": "normal",
+      "fecha": "ANTES DEL 11 NOV",
+      "texto": "Todo arrancó con un escándalo. Según el New York Times, la inteligencia de Estados Unidos sospechaba que una mujer con la que Jensen Huang, el fundador de Nvidia, tuvo una relación... había sido reclutada por China.",
+      "archivo": "voz/02.mp3",
+      "duracion": 12.888,
+      "rate": 13,
+      "pitch": 0,
+      "palabrasEdge": [
+        {
+          "texto": "Todo",
+          "inicio": 0.09425,
+          "fin": 0.326541
+        },
+        {
+          "texto": "arrancó",
+          "inicio": 0.326541,
+          "fin": 0.680541
+        },
+        {
+          "texto": "con",
+          "inicio": 0.746916,
+          "fin": 0.857541
+        },
+        {
+          "texto": "un",
+          "inicio": 0.879666,
+          "fin": 0.946041
+        },
+        {
+          "texto": "escándalo",
+          "inicio": 0.968125,
+          "fin": 1.543333
+        },
+        {
+          "texto": "Según",
+          "inicio": 2.389375,
+          "fin": 2.7655
+        },
+        {
+          "texto": "el",
+          "inicio": 2.776541,
+          "fin": 2.865041
+        },
+        {
+          "texto": "New",
+          "inicio": 2.887166,
+          "fin": 3.019916
+        },
+        {
+          "texto": "York",
+          "inicio": 3.042041,
+          "fin": 3.263291
+        },
+        {
+          "texto": "Times",
+          "inicio": 3.329666,
+          "fin": 3.727916
+        },
+        {
+          "texto": "la",
+          "inicio": 3.938041,
+          "fin": 4.004416
+        },
+        {
+          "texto": "inteligencia",
+          "inicio": 4.0155,
+          "fin": 4.568583
+        },
+        {
+          "texto": "de",
+          "inicio": 4.60175,
+          "fin": 4.6349159
+        },
+        {
+          "texto": "Estados",
+          "inicio": 4.646,
+          "fin": 5
+        },
+        {
+          "texto": "Unidos",
+          "inicio": 5.011041,
+          "fin": 5.276541
+        },
+        {
+          "texto": "sospechaba",
+          "inicio": 5.276541,
+          "fin": 5.785374
+        },
+        {
+          "texto": "que",
+          "inicio": 5.85175,
+          "fin": 5.907041
+        },
+        {
+          "texto": "una",
+          "inicio": 5.94025,
+          "fin": 6.073
+        },
+        {
+          "texto": "mujer",
+          "inicio": 6.106208,
+          "fin": 6.426999
+        },
+        {
+          "texto": "con",
+          "inicio": 6.460166,
+          "fin": 6.548666
+        },
+        {
+          "texto": "la",
+          "inicio": 6.548666,
+          "fin": 6.626082
+        },
+        {
+          "texto": "que",
+          "inicio": 6.681416,
+          "fin": 6.736707
+        },
+        {
+          "texto": "Jensen",
+          "inicio": 6.769916,
+          "fin": 7.134957
+        },
+        {
+          "texto": "Huang",
+          "inicio": 7.146,
+          "fin": 7.533166
+        },
+        {
+          "texto": "el",
+          "inicio": 7.80975,
+          "fin": 7.89825
+        },
+        {
+          "texto": "fundador",
+          "inicio": 7.920333,
+          "fin": 8.351749
+        },
+        {
+          "texto": "de",
+          "inicio": 8.396,
+          "fin": 8.473416
+        },
+        {
+          "texto": "Nvidia",
+          "inicio": 8.473458,
+          "fin": 8.915916
+        },
+        {
+          "texto": "tuvo",
+          "inicio": 9.236708,
+          "fin": 9.380499
+        },
+        {
+          "texto": "una",
+          "inicio": 9.380541,
+          "fin": 9.546457
+        },
+        {
+          "texto": "relación",
+          "inicio": 9.568583,
+          "fin": 10.132749
+        },
+        {
+          "texto": "había",
+          "inicio": 10.464583,
+          "fin": 10.730083
+        },
+        {
+          "texto": "sido",
+          "inicio": 10.763291,
+          "fin": 11.006666
+        },
+        {
+          "texto": "reclutada",
+          "inicio": 11.039833,
+          "fin": 11.471249
+        },
+        {
+          "texto": "por",
+          "inicio": 11.537625,
+          "fin": 11.64825
+        },
+        {
+          "texto": "China",
+          "inicio": 11.714583,
+          "fin": 12.035374
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "tipo": "normal",
+      "fecha": "11 NOV",
+      "texto": "Jensen admitió la infidelidad. Y el 11 de noviembre... renunció. Después de 33 años.",
+      "archivo": "voz/03.mp3",
+      "duracion": 7.68,
+      "rate": 13,
+      "pitch": 0,
+      "palabrasEdge": [
+        {
+          "texto": "Jensen",
+          "inicio": 0.095666,
+          "fin": 0.460707
+        },
+        {
+          "texto": "admitió",
+          "inicio": 0.471791,
+          "fin": 0.870041
+        },
+        {
+          "texto": "la",
+          "inicio": 0.91425,
+          "fin": 0.9585
+        },
+        {
+          "texto": "infidelidad",
+          "inicio": 0.969583,
+          "fin": 1.622249
+        },
+        {
+          "texto": "Y",
+          "inicio": 2.45575,
+          "fin": 2.54425
+        },
+        {
+          "texto": "el",
+          "inicio": 2.555291,
+          "fin": 2.643791
+        },
+        {
+          "texto": "11",
+          "inicio": 2.677,
+          "fin": 2.909291
+        },
+        {
+          "texto": "de",
+          "inicio": 3.008833,
+          "fin": 3.008833
+        },
+        {
+          "texto": "noviembre",
+          "inicio": 3.053083,
+          "fin": 3.584041
+        },
+        {
+          "texto": "renunció",
+          "inicio": 3.827416,
+          "fin": 4.391582
+        },
+        {
+          "texto": "Después",
+          "inicio": 5.254416,
+          "fin": 5.619457
+        },
+        {
+          "texto": "de",
+          "inicio": 5.641583,
+          "fin": 5.696874
+        },
+        {
+          "texto": "33 años",
+          "inicio": 5.763291,
+          "fin": 6.825207
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "tipo": "clave",
+      "fecha": "DÍAS DESPUÉS",
+      "texto": "Pero mirá esto. Días después, Nvidia presentó resultados RÉCORD: ciento quince mil millones de dólares en un trimestre. El doble que hace un año.",
+      "archivo": "voz/04.mp3",
+      "duracion": 12.024,
+      "rate": -5,
+      "pitch": -2,
+      "palabrasEdge": [
+        {
+          "texto": "Pero",
+          "inicio": 0.102625,
+          "fin": 0.313166
+        },
+        {
+          "texto": "mirá",
+          "inicio": 0.339458,
+          "fin": 0.602624
+        },
+        {
+          "texto": "esto",
+          "inicio": 0.65525,
+          "fin": 1.0105
+        },
+        {
+          "texto": "Días",
+          "inicio": 2.039458,
+          "fin": 2.394708
+        },
+        {
+          "texto": "después",
+          "inicio": 2.39475,
+          "fin": 2.973708
+        },
+        {
+          "texto": "Nvidia",
+          "inicio": 3.184208,
+          "fin": 3.565791
+        },
+        {
+          "texto": "presentó",
+          "inicio": 3.631583,
+          "fin": 4.065791
+        },
+        {
+          "texto": "resultados",
+          "inicio": 4.10525,
+          "fin": 4.671041
+        },
+        {
+          "texto": "RÉCORD",
+          "inicio": 4.710541,
+          "fin": 5.184207
+        },
+        {
+          "texto": "ciento",
+          "inicio": 5.5,
+          "fin": 5.921041
+        },
+        {
+          "texto": "quince",
+          "inicio": 5.986833,
+          "fin": 6.276291
+        },
+        {
+          "texto": "mil",
+          "inicio": 6.315791,
+          "fin": 6.473666
+        },
+        {
+          "texto": "millones",
+          "inicio": 6.513166,
+          "fin": 6.986832
+        },
+        {
+          "texto": "de",
+          "inicio": 7,
+          "fin": 7.039458
+        },
+        {
+          "texto": "dólares",
+          "inicio": 7.092125,
+          "fin": 7.592125
+        },
+        {
+          "texto": "en",
+          "inicio": 7.657875,
+          "fin": 7.763125
+        },
+        {
+          "texto": "un",
+          "inicio": 7.789458,
+          "fin": 7.921041
+        },
+        {
+          "texto": "trimestre",
+          "inicio": 7.934208,
+          "fin": 8.526333
+        },
+        {
+          "texto": "El",
+          "inicio": 9.539458,
+          "fin": 9.710499
+        },
+        {
+          "texto": "doble",
+          "inicio": 9.776333,
+          "fin": 10.078958
+        },
+        {
+          "texto": "que",
+          "inicio": 10.157875,
+          "fin": 10.236833
+        },
+        {
+          "texto": "hace",
+          "inicio": 10.25,
+          "fin": 10.486833
+        },
+        {
+          "texto": "un",
+          "inicio": 10.526333,
+          "fin": 10.618458
+        },
+        {
+          "texto": "año",
+          "inicio": 10.64475,
+          "fin": 11.013166
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "tipo": "normal",
+      "fecha": "7 SEMANAS EN BAJA",
+      "texto": "Igual, la acción no paraba de caer. Siete semanas seguidas en baja... la peor racha desde 2008.",
+      "archivo": "voz/05.mp3",
+      "duracion": 7.608,
+      "rate": 13,
+      "pitch": 0,
+      "palabrasEdge": [
+        {
+          "texto": "Igual",
+          "inicio": 0.09425,
+          "fin": 0.614166
+        },
+        {
+          "texto": "la",
+          "inicio": 0.813291,
+          "fin": 0.901749
+        },
+        {
+          "texto": "acción",
+          "inicio": 0.90175,
+          "fin": 1.3
+        },
+        {
+          "texto": "no",
+          "inicio": 1.333166,
+          "fin": 1.421666
+        },
+        {
+          "texto": "paraba",
+          "inicio": 1.488041,
+          "fin": 1.764582
+        },
+        {
+          "texto": "de",
+          "inicio": 1.819916,
+          "fin": 1.875207
+        },
+        {
+          "texto": "caer",
+          "inicio": 1.930541,
+          "fin": 2.218166
+        },
+        {
+          "texto": "Siete",
+          "inicio": 3.075208,
+          "fin": 3.407083
+        },
+        {
+          "texto": "semanas",
+          "inicio": 3.429208,
+          "fin": 3.805291
+        },
+        {
+          "texto": "seguidas",
+          "inicio": 3.805291,
+          "fin": 4.236707
+        },
+        {
+          "texto": "en",
+          "inicio": 4.236708,
+          "fin": 4.303083
+        },
+        {
+          "texto": "baja",
+          "inicio": 4.369458,
+          "fin": 4.734499
+        },
+        {
+          "texto": "la",
+          "inicio": 5.033166,
+          "fin": 5.154832
+        },
+        {
+          "texto": "peor",
+          "inicio": 5.232291,
+          "fin": 5.442457
+        },
+        {
+          "texto": "racha",
+          "inicio": 5.475666,
+          "fin": 5.818582
+        },
+        {
+          "texto": "desde",
+          "inicio": 5.85175,
+          "fin": 6.02875
+        },
+        {
+          "texto": "2008",
+          "inicio": 6.073,
+          "fin": 6.758875
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "tipo": "gancho",
+      "fecha": "23 NOV",
+      "texto": "¿Y qué hizo el directorio? Lo volvió a poner. El 23 de noviembre, Jensen volvió como CEO... y la acción se disparó.",
+      "archivo": "voz/06.mp3",
+      "duracion": 8.736,
+      "rate": 12,
+      "pitch": 3,
+      "palabrasEdge": [
+        {
+          "texto": "Y",
+          "inicio": 0.097333,
+          "fin": 0.153124
+        },
+        {
+          "texto": "qué",
+          "inicio": 0.220083,
+          "fin": 0.298208
+        },
+        {
+          "texto": "hizo",
+          "inicio": 0.298208,
+          "fin": 0.532583
+        },
+        {
+          "texto": "el",
+          "inicio": 0.532583,
+          "fin": 0.577208
+        },
+        {
+          "texto": "directorio",
+          "inicio": 0.621875,
+          "fin": 1.20225
+        },
+        {
+          "texto": "Lo",
+          "inicio": 2.03125,
+          "fin": 2.176333
+        },
+        {
+          "texto": "volvió",
+          "inicio": 2.209833,
+          "fin": 2.499999
+        },
+        {
+          "texto": "a",
+          "inicio": 2.5,
+          "fin": 2.5223329
+        },
+        {
+          "texto": "poner",
+          "inicio": 2.589291,
+          "fin": 2.924124
+        },
+        {
+          "texto": "El",
+          "inicio": 3.794625,
+          "fin": 3.939708
+        },
+        {
+          "texto": "23",
+          "inicio": 3.962041,
+          "fin": 4.441957
+        },
+        {
+          "texto": "de",
+          "inicio": 4.453125,
+          "fin": 4.49775
+        },
+        {
+          "texto": "noviembre",
+          "inicio": 4.53125,
+          "fin": 5.044625
+        },
+        {
+          "texto": "Jensen",
+          "inicio": 5.301333,
+          "fin": 5.658458
+        },
+        {
+          "texto": "volvió",
+          "inicio": 5.714291,
+          "fin": 5.970999
+        },
+        {
+          "texto": "como",
+          "inicio": 6.026791,
+          "fin": 6.205374
+        },
+        {
+          "texto": "CEO",
+          "inicio": 6.238833,
+          "fin": 6.595958
+        },
+        {
+          "texto": "y",
+          "inicio": 6.830375,
+          "fin": 6.886166
+        },
+        {
+          "texto": "la",
+          "inicio": 6.919625,
+          "fin": 6.975416
+        },
+        {
+          "texto": "acción",
+          "inicio": 6.975458,
+          "fin": 7.310291
+        },
+        {
+          "texto": "se",
+          "inicio": 7.332583,
+          "fin": 7.410708
+        },
+        {
+          "texto": "disparó",
+          "inicio": 7.477666,
+          "fin": 7.868291
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "tipo": "normal",
+      "fecha": "1 DIC",
+      "texto": "Pero duró poco. El 1 de diciembre lo interrogaron en el Congreso durante casi doce horas.",
+      "archivo": "voz/07.mp3",
+      "duracion": 6.216,
+      "rate": 13,
+      "pitch": 0,
+      "palabrasEdge": [
+        {
+          "texto": "Pero",
+          "inicio": 0.09425,
+          "fin": 0.282291
+        },
+        {
+          "texto": "duró",
+          "inicio": 0.3155,
+          "fin": 0.53675
+        },
+        {
+          "texto": "poco",
+          "inicio": 0.603083,
+          "fin": 0.912833
+        },
+        {
+          "texto": "El",
+          "inicio": 1.736708,
+          "fin": 1.880499
+        },
+        {
+          "texto": "1",
+          "inicio": 1.913708,
+          "fin": 2.068583
+        },
+        {
+          "texto": "de",
+          "inicio": 2.146,
+          "fin": 2.146
+        },
+        {
+          "texto": "diciembre",
+          "inicio": 2.223458,
+          "fin": 2.654874
+        },
+        {
+          "texto": "lo",
+          "inicio": 2.688041,
+          "fin": 2.743332
+        },
+        {
+          "texto": "interrogaron",
+          "inicio": 2.754416,
+          "fin": 3.329624
+        },
+        {
+          "texto": "en",
+          "inicio": 3.35175,
+          "fin": 3.418125
+        },
+        {
+          "texto": "el",
+          "inicio": 3.44025,
+          "fin": 3.539791
+        },
+        {
+          "texto": "Congreso",
+          "inicio": 3.573,
+          "fin": 3.993333
+        },
+        {
+          "texto": "durante",
+          "inicio": 4.037625,
+          "fin": 4.347375
+        },
+        {
+          "texto": "casi",
+          "inicio": 4.413708,
+          "fin": 4.634958
+        },
+        {
+          "texto": "doce",
+          "inicio": 4.679208,
+          "fin": 4.944708
+        },
+        {
+          "texto": "horas",
+          "inicio": 4.988958,
+          "fin": 5.376124
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "tipo": "clave",
+      "fecha": "1 DIC",
+      "texto": "Y según los legisladores, admitió que algunos chips terminaron en China. Él niega haber compartido secretos.",
+      "archivo": "voz/08.mp3",
+      "duracion": 8.52,
+      "rate": -5,
+      "pitch": -2,
+      "palabrasEdge": [
+        {
+          "texto": "Y",
+          "inicio": 0.102625,
+          "fin": 0.221041
+        },
+        {
+          "texto": "según",
+          "inicio": 0.247375,
+          "fin": 0.563166
+        },
+        {
+          "texto": "los",
+          "inicio": 0.576333,
+          "fin": 0.707916
+        },
+        {
+          "texto": "legisladores",
+          "inicio": 0.734208,
+          "fin": 1.655249
+        },
+        {
+          "texto": "admitió",
+          "inicio": 1.90525,
+          "fin": 2.418416
+        },
+        {
+          "texto": "que",
+          "inicio": 2.497375,
+          "fin": 2.55
+        },
+        {
+          "texto": "algunos",
+          "inicio": 2.55,
+          "fin": 2.931583
+        },
+        {
+          "texto": "chips",
+          "inicio": 3.010541,
+          "fin": 3.273707
+        },
+        {
+          "texto": "terminaron",
+          "inicio": 3.313166,
+          "fin": 3.839499
+        },
+        {
+          "texto": "en",
+          "inicio": 3.865791,
+          "fin": 4.036832
+        },
+        {
+          "texto": "China",
+          "inicio": 4.036833,
+          "fin": 4.444708
+        },
+        {
+          "texto": "Él",
+          "inicio": 5.460541,
+          "fin": 5.631582
+        },
+        {
+          "texto": "niega",
+          "inicio": 5.671041,
+          "fin": 5.947374
+        },
+        {
+          "texto": "haber",
+          "inicio": 5.947375,
+          "fin": 6.184208
+        },
+        {
+          "texto": "compartido",
+          "inicio": 6.236833,
+          "fin": 6.749999
+        },
+        {
+          "texto": "secretos",
+          "inicio": 6.776333,
+          "fin": 7.526333
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "tipo": "cierre",
+      "fecha": "ESTA SEMANA",
+      "texto": "Esta semana, la acción quedó más de un tercio abajo de su máximo. ¿Comprás o te alejás? Te leo en los comentarios.",
+      "archivo": "voz/09.mp3",
+      "duracion": 9.528,
+      "rate": 0,
+      "pitch": -2,
+      "palabrasEdge": [
+        {
+          "texto": "Esta",
+          "inicio": 0.1,
+          "fin": 0.3875
+        },
+        {
+          "texto": "semana",
+          "inicio": 0.4125,
+          "fin": 0.95
+        },
+        {
+          "texto": "la",
+          "inicio": 1.1875,
+          "fin": 1.275
+        },
+        {
+          "texto": "acción",
+          "inicio": 1.275,
+          "fin": 1.7125
+        },
+        {
+          "texto": "quedó",
+          "inicio": 1.7375,
+          "fin": 1.9375
+        },
+        {
+          "texto": "más",
+          "inicio": 1.975,
+          "fin": 2.175
+        },
+        {
+          "texto": "de",
+          "inicio": 2.2,
+          "fin": 2.275
+        },
+        {
+          "texto": "un",
+          "inicio": 2.3,
+          "fin": 2.475
+        },
+        {
+          "texto": "tercio",
+          "inicio": 2.4875,
+          "fin": 2.8
+        },
+        {
+          "texto": "abajo",
+          "inicio": 2.8,
+          "fin": 3.15
+        },
+        {
+          "texto": "de",
+          "inicio": 3.2,
+          "fin": 3.25
+        },
+        {
+          "texto": "su",
+          "inicio": 3.275,
+          "fin": 3.4
+        },
+        {
+          "texto": "máximo",
+          "inicio": 3.425,
+          "fin": 3.9375
+        },
+        {
+          "texto": "Comprás",
+          "inicio": 4.8875,
+          "fin": 5.3375
+        },
+        {
+          "texto": "o",
+          "inicio": 5.35,
+          "fin": 5.4125
+        },
+        {
+          "texto": "te",
+          "inicio": 5.4875,
+          "fin": 5.55
+        },
+        {
+          "texto": "alejás",
+          "inicio": 5.55,
+          "fin": 6.1625
+        },
+        {
+          "texto": "Te",
+          "inicio": 7.0875,
+          "fin": 7.2
+        },
+        {
+          "texto": "leo",
+          "inicio": 7.2375,
+          "fin": 7.5
+        },
+        {
+          "texto": "en",
+          "inicio": 7.5125,
+          "fin": 7.5875
+        },
+        {
+          "texto": "los",
+          "inicio": 7.5875,
+          "fin": 7.75
+        },
+        {
+          "texto": "comentarios",
+          "inicio": 7.7625,
+          "fin": 8.5875
+        }
+      ]
+    }
+  ]
+}

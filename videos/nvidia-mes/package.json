@@ -1,0 +1,30 @@
+{
+  "name": "nvidia-mes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@remotion/captions": "^4.0.548",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/install-whisper-cpp": "^4.0.548",
+    "@remotion/media-parser": "^4.0.548",
+    "@remotion/media-utils": "^4.0.548",
+    "https-proxy-agent": "^9.1.0",
+    "msedge-tts": "^2.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "voz": "tsx scripts/voz.ts",
+    "transcribir": "tsx scripts/transcribir.ts",
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts NvidiaMes out/nvidia-mes.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p"
+  }
+}

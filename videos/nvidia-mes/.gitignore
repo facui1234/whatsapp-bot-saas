@@ -1,0 +1,6 @@
+node_modules
+out
+whisper.cpp
+.tmp-whisper
+.qa
+*.log

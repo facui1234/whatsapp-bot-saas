@@ -1,0 +1,24 @@
+{
+  "voz": "es-AR-ElenaNeural",
+  "pausaSegundos": 0.15,
+  "frases": [
+    { "id": 1, "tipo": "gancho", "fecha": "ÚLTIMO MES",
+      "texto": "La empresa de los chips de la inteligencia artificial tuvo un mes de LOCOS. Te lo resumo en un minuto." },
+    { "id": 2, "tipo": "normal", "fecha": "ANTES DEL 11 NOV",
+      "texto": "Todo arrancó con un escándalo. Según el New York Times, la inteligencia de Estados Unidos sospechaba que una mujer con la que Jensen Huang, el fundador de Nvidia, tuvo una relación... había sido reclutada por China." },
+    { "id": 3, "tipo": "normal", "fecha": "11 NOV",
+      "texto": "Jensen admitió la infidelidad. Y el 11 de noviembre... renunció. Después de 33 años." },
+    { "id": 4, "tipo": "clave", "fecha": "DÍAS DESPUÉS",
+      "texto": "Pero mirá esto. Días después, Nvidia presentó resultados RÉCORD: ciento quince mil millones de dólares en un trimestre. El doble que hace un año." },
+    { "id": 5, "tipo": "normal", "fecha": "7 SEMANAS EN BAJA",
+      "texto": "Igual, la acción no paraba de caer. Siete semanas seguidas en baja... la peor racha desde 2008." },
+    { "id": 6, "tipo": "gancho", "fecha": "23 NOV",
+      "texto": "¿Y qué hizo el directorio? Lo volvió a poner. El 23 de noviembre, Jensen volvió como CEO... y la acción se disparó." },
+    { "id": 7, "tipo": "normal", "fecha": "1 DIC",
+      "texto": "Pero duró poco. El 1 de diciembre lo interrogaron en el Congreso durante casi doce horas." },
+    { "id": 8, "tipo": "clave", "fecha": "1 DIC",
+      "texto": "Y según los legisladores, admitió que algunos chips terminaron en China. Él niega haber compartido secretos." },
+    { "id": 9, "tipo": "cierre", "fecha": "ESTA SEMANA",
+      "texto": "Esta semana, la acción quedó más de un tercio abajo de su máximo. ¿Comprás o te alejás? Te leo en los comentarios." }
+  ]
+}
