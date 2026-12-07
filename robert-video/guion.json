@@ -1,0 +1,67 @@
+{
+  "elevenlabs": {
+    "voiceId": "1NQ6aIFzE8xHC3CH1WGy",
+    "modelId": "eleven_multilingual_v2",
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "velocidades": [
+      0.92,
+      0.98,
+      1.0
+    ]
+  },
+  "frases": [
+    {
+      "id": 1,
+      "inicio": 0.3,
+      "limite": 2.3,
+      "texto": "Tus clientes te escriben a toda hora."
+    },
+    {
+      "id": 2,
+      "inicio": 2.4,
+      "limite": 4.1,
+      "texto": "¿Y si nadie se quedara sin respuesta?",
+      "alternativas": [
+        "¿Y si nadie quedara sin respuesta?",
+        "¿Y si nadie quedara sin contestar?"
+      ]
+    },
+    {
+      "id": 3,
+      "inicio": 4.2,
+      "limite": 6.1,
+      "texto": "Róbert entiende, revisa tu stock…"
+    },
+    {
+      "id": 4,
+      "inicio": 6.2,
+      "limite": 8.1,
+      "texto": "…y contesta como vos."
+    },
+    {
+      "id": 5,
+      "inicio": 8.2,
+      "limite": 10.7,
+      "texto": "A cualquier hora. Sin inventar nada."
+    },
+    {
+      "id": 6,
+      "inicio": 10.8,
+      "limite": 12.7,
+      "texto": "Conocé a Róbert."
+    },
+    {
+      "id": 7,
+      "inicio": 12.8,
+      "limite": 14.85,
+      "texto": "Probalo gratis. Lo armamos con tus productos.",
+      "alternativas": [
+        "Probalo gratis. Armado con tus productos.",
+        "Probalo gratis, con tus productos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "1": {
+    "id": 1,
+    "texto": "Tus clientes te escriben a toda hora.",
+    "inicio": 0.3,
+    "limite": 2.3,
+    "speed": 0.98,
+    "habla": 1.881,
+    "archivo": "voz/01.wav",
+    "duracion": 1.981,
+    "padAntes": 0
+  },
+  "2": {
+    "id": 2,
+    "texto": "¿Y si nadie se quedara sin respuesta?",
+    "textoOriginal": "¿Y si nadie se quedara sin respuesta?",
+    "inicio": 2.4,
+    "limite": 4.1,
+    "speed": 0.92,
+    "habla": 1.649,
+    "archivo": "voz/02.wav",
+    "duracion": 1.7890000000000001,
+    "padAntes": 0.04
+  },
+  "3": {
+    "id": 3,
+    "texto": "Róbert entiende, revisa tu stock…",
+    "inicio": 4.2,
+    "limite": 6.1,
+    "speed": 0.98,
+    "habla": 1.66,
+    "archivo": "voz/03.wav",
+    "duracion": 1.76,
+    "padAntes": 0
+  },
+  "4": {
+    "id": 4,
+    "texto": "…y contesta como vos.",
+    "inicio": 6.2,
+    "limite": 8.1,
+    "speed": 0.92,
+    "habla": 1.382,
+    "archivo": "voz/04.wav",
+    "duracion": 1.522,
+    "padAntes": 0.039999999999999994
+  },
+  "5": {
+    "id": 5,
+    "texto": "A cualquier hora. Sin inventar nada.",
+    "inicio": 8.2,
+    "limite": 10.7,
+    "speed": 0.92,
+    "habla": 2.078,
+    "archivo": "voz/05.wav",
+    "duracion": 2.178,
+    "padAntes": 0
+  },
+  "6": {
+    "id": 6,
+    "texto": "Conocé a Róbert.",
+    "inicio": 10.8,
+    "limite": 12.7,
+    "speed": 0.92,
+    "habla": 1.08,
+    "archivo": "voz/06.wav",
+    "duracion": 1.1800000000000002,
+    "padAntes": 0
+  },
+  "7": {
+    "id": 7,
+    "texto": "Probalo gratis, con tus productos.",
+    "textoOriginal": "Probalo gratis. Lo armamos con tus productos.",
+    "inicio": 12.8,
+    "limite": 14.85,
+    "speed": 0.92,
+    "habla": 1.985,
+    "archivo": "voz/07.wav",
+    "duracion": 2.085,
+    "padAntes": 0
+  }
+}
