@@ -1,0 +1,98 @@
+{
+  "1": {
+    "id": 1,
+    "texto": "Tu negocio recibe mensajes por WhatsApp todo el día.",
+    "textoOriginal": "Tu negocio recibe mensajes por WhatsApp todo el día.",
+    "inicio": 0.3,
+    "limite": 4.1,
+    "speed": 0.82,
+    "habla": 3.648833333333333,
+    "archivo": "voz/01.wav",
+    "duracion": 3.7888333333333333,
+    "padAntes": 0.039999999999999994
+  },
+  "2": {
+    "id": 2,
+    "texto": "Conocé a Róbert, tu asistente con IA.",
+    "textoOriginal": "Conocé a Róbert, tu asistente con IA.",
+    "inicio": 4.2,
+    "limite": 7.25,
+    "speed": 0.82,
+    "habla": 2.1084375,
+    "archivo": "voz/02.wav",
+    "duracion": 2.2484375,
+    "padAntes": 0.04
+  },
+  "3": {
+    "id": 3,
+    "texto": "Consultorios,",
+    "textoOriginal": "Consultorios,",
+    "inicio": 7.3,
+    "limite": 8.75,
+    "speed": 0.82,
+    "habla": 0.8981250000000001,
+    "archivo": "voz/03.wav",
+    "duracion": 1.0381250000000002,
+    "padAntes": 0.04
+  },
+  "4": {
+    "id": 4,
+    "texto": "comercios,",
+    "textoOriginal": "comercios,",
+    "inicio": 8.8,
+    "limite": 10.25,
+    "speed": 0.82,
+    "habla": 0.7894791666666666,
+    "archivo": "voz/04.wav",
+    "duracion": 0.8894791666666666,
+    "padAntes": 0
+  },
+  "5": {
+    "id": 5,
+    "texto": "asesores,",
+    "textoOriginal": "asesores,",
+    "inicio": 10.3,
+    "limite": 11.75,
+    "speed": 0.82,
+    "habla": 0.6351666666666667,
+    "archivo": "voz/05.wav",
+    "duracion": 0.7501666666666666,
+    "padAntes": 0.015
+  },
+  "6": {
+    "id": 6,
+    "texto": "estudios jurídicos.",
+    "textoOriginal": "estudios jurídicos.",
+    "inicio": 11.7,
+    "limite": 13.55,
+    "speed": 0.82,
+    "habla": 1.4396458333333333,
+    "archivo": "voz/06.wav",
+    "duracion": 1.5396458333333334,
+    "padAntes": 0
+  },
+  "7": {
+    "id": 7,
+    "texto": "Responde al instante, con tu información.",
+    "textoOriginal": "Responde al instante, con tu información.",
+    "inicio": 13.3,
+    "limite": 16.0,
+    "speed": 0.82,
+    "habla": 2.1870833333333333,
+    "archivo": "voz/07.wav",
+    "duracion": 2.3120833333333333,
+    "padAntes": 0.025
+  },
+  "8": {
+    "id": 8,
+    "texto": "Probalo gratis. Te lo armamos a tu medida.",
+    "textoOriginal": "Probalo gratis. Te lo armamos a tu medida.",
+    "inicio": 16.3,
+    "limite": 19.6,
+    "speed": 0.82,
+    "habla": 3.0714791666666668,
+    "archivo": "voz/08.wav",
+    "duracion": 3.171479166666667,
+    "padAntes": 0
+  }
+}
