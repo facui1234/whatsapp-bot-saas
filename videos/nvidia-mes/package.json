@@ -23,6 +23,7 @@
   },
   "scripts": {
     "voz": "tsx scripts/voz.ts",
+    "voz:eleven": "tsx scripts/voz-eleven.ts",
     "transcribir": "tsx scripts/transcribir.ts",
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts NvidiaMes out/nvidia-mes.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p"

@@ -1,6 +1,6 @@
 {
-  "fuente": "edge-tts",
-  "modelo": "small",
+  "fuente": "elevenlabs-timestamps",
+  "modelo": "eleven_multilingual_v2",
   "frases": [
     {
       "id": 1,
@@ -8,103 +8,103 @@
       "palabras": [
         {
           "texto": "La",
-          "inicio": 0.094625,
-          "fin": 0.217375
+          "inicio": 0,
+          "fin": 0.128
         },
         {
           "texto": "empresa",
-          "inicio": 0.217416,
-          "fin": 0.563416
+          "inicio": 0.151,
+          "fin": 0.499
         },
         {
           "texto": "de",
-          "inicio": 0.630375,
-          "fin": 0.630375
+          "inicio": 0.522,
+          "fin": 0.592
         },
         {
           "texto": "los",
-          "inicio": 0.663833,
-          "fin": 0.786583
+          "inicio": 0.627,
+          "fin": 0.755
         },
         {
           "texto": "chips",
-          "inicio": 0.842416,
-          "fin": 1.054457
+          "inicio": 0.813,
+          "fin": 1.045
         },
         {
           "texto": "de",
-          "inicio": 1.087958,
-          "fin": 1.143749
+          "inicio": 1.08,
+          "fin": 1.126
         },
         {
           "texto": "la",
-          "inicio": 1.17725,
-          "fin": 1.221875
+          "inicio": 1.161,
+          "fin": 1.207
         },
         {
           "texto": "inteligencia",
-          "inicio": 1.244208,
-          "fin": 1.813374
+          "inicio": 1.242,
+          "fin": 1.846
         },
         {
           "texto": "artificial",
-          "inicio": 1.813375,
-          "fin": 2.349083
+          "inicio": 1.869,
+          "fin": 2.45
         },
         {
           "texto": "tuvo",
-          "inicio": 2.416083,
-          "fin": 2.594666
+          "inicio": 2.531,
+          "fin": 2.752
         },
         {
           "texto": "un",
-          "inicio": 2.605791,
-          "fin": 2.672749
+          "inicio": 2.798,
+          "fin": 2.856
         },
         {
           "texto": "mes",
-          "inicio": 2.683916,
-          "fin": 2.840166
+          "inicio": 2.914,
+          "fin": 3.088
         },
         {
           "texto": "de",
-          "inicio": 2.851333,
-          "fin": 2.907124
+          "inicio": 3.146,
+          "fin": 3.216
         },
         {
           "texto": "LOCOS.",
-          "inicio": 2.940625,
-          "fin": 3.387041
+          "inicio": 3.274,
+          "fin": 3.843
         },
         {
           "texto": "Te",
-          "inicio": 4.21875,
-          "fin": 4.319208
+          "inicio": 4.029,
+          "fin": 4.122
         },
         {
           "texto": "lo",
-          "inicio": 4.363833,
-          "fin": 4.453124
+          "inicio": 4.156,
+          "fin": 4.226
         },
         {
           "texto": "resumo",
-          "inicio": 4.486625,
-          "fin": 4.866083
+          "inicio": 4.284,
+          "fin": 4.621
         },
         {
           "texto": "en",
-          "inicio": 4.87725,
-          "fin": 4.944208
+          "inicio": 4.656,
+          "fin": 4.702
         },
         {
           "texto": "un",
-          "inicio": 4.9665,
-          "fin": 5.033458
+          "inicio": 4.772,
+          "fin": 4.818
         },
         {
           "texto": "minuto.",
-          "inicio": 5.0335,
-          "fin": 5.491083
+          "inicio": 4.841,
+          "fin": 6.037
         }
       ]
     },
@@ -114,183 +114,183 @@
       "palabras": [
         {
           "texto": "Todo",
-          "inicio": 0.09425,
-          "fin": 0.326541
+          "inicio": 0,
+          "fin": 0.325
         },
         {
           "texto": "arrancó",
-          "inicio": 0.326541,
-          "fin": 0.680541
+          "inicio": 0.36,
+          "fin": 0.731
         },
         {
           "texto": "con",
-          "inicio": 0.746916,
-          "fin": 0.857541
+          "inicio": 0.789,
+          "fin": 0.917
         },
         {
           "texto": "un",
-          "inicio": 0.879666,
-          "fin": 0.946041
+          "inicio": 0.975,
+          "fin": 1.033
         },
         {
           "texto": "escándalo.",
-          "inicio": 0.968125,
-          "fin": 1.543333
+          "inicio": 1.091,
+          "fin": 1.776
         },
         {
           "texto": "Según",
-          "inicio": 2.389375,
-          "fin": 2.7655
+          "inicio": 1.962,
+          "fin": 2.264
         },
         {
           "texto": "el",
-          "inicio": 2.776541,
-          "fin": 2.865041
+          "inicio": 2.322,
+          "fin": 2.38
         },
         {
           "texto": "New",
-          "inicio": 2.887166,
-          "fin": 3.019916
+          "inicio": 2.438,
+          "fin": 2.543
         },
         {
           "texto": "York",
-          "inicio": 3.042041,
-          "fin": 3.263291
+          "inicio": 2.589,
+          "fin": 2.798
         },
         {
           "texto": "Times,",
-          "inicio": 3.329666,
-          "fin": 3.727916
+          "inicio": 2.833,
+          "fin": 3.274
         },
         {
           "texto": "la",
-          "inicio": 3.938041,
-          "fin": 4.004416
+          "inicio": 3.46,
+          "fin": 3.529
         },
         {
           "texto": "inteligencia",
-          "inicio": 4.0155,
-          "fin": 4.568583
+          "inicio": 3.576,
+          "fin": 4.296
         },
         {
           "texto": "de",
-          "inicio": 4.60175,
-          "fin": 4.6349159
+          "inicio": 4.342,
+          "fin": 4.412
         },
         {
           "texto": "Estados",
-          "inicio": 4.646,
-          "fin": 5
+          "inicio": 4.458,
+          "fin": 4.841
         },
         {
           "texto": "Unidos",
-          "inicio": 5.011041,
-          "fin": 5.276541
+          "inicio": 4.923,
+          "fin": 5.236
         },
         {
           "texto": "sospechaba",
-          "inicio": 5.276541,
-          "fin": 5.785374
+          "inicio": 5.259,
+          "fin": 5.886
         },
         {
           "texto": "que",
-          "inicio": 5.85175,
-          "fin": 5.907041
+          "inicio": 5.944,
+          "fin": 6.06
         },
         {
           "texto": "una",
-          "inicio": 5.94025,
-          "fin": 6.073
+          "inicio": 6.118,
+          "fin": 6.258
         },
         {
           "texto": "mujer",
-          "inicio": 6.106208,
-          "fin": 6.426999
+          "inicio": 6.304,
+          "fin": 6.711
         },
         {
           "texto": "con",
-          "inicio": 6.460166,
-          "fin": 6.548666
+          "inicio": 6.78,
+          "fin": 6.908
         },
         {
           "texto": "la",
-          "inicio": 6.548666,
-          "fin": 6.626082
+          "inicio": 6.966,
+          "fin": 7.047
         },
         {
           "texto": "que",
-          "inicio": 6.681416,
-          "fin": 6.736707
+          "inicio": 7.105,
+          "fin": 7.21
         },
         {
           "texto": "Jensen",
-          "inicio": 6.769916,
-          "fin": 7.134957
+          "inicio": 7.314,
+          "fin": 7.674
         },
         {
           "texto": "Huang,",
-          "inicio": 7.146,
-          "fin": 7.533166
+          "inicio": 7.779,
+          "fin": 8.231
         },
         {
           "texto": "el",
-          "inicio": 7.80975,
-          "fin": 7.89825
+          "inicio": 8.452,
+          "fin": 8.591
         },
         {
           "texto": "fundador",
-          "inicio": 7.920333,
-          "fin": 8.351749
+          "inicio": 8.649,
+          "fin": 9.091
         },
         {
           "texto": "de",
-          "inicio": 8.396,
-          "fin": 8.473416
+          "inicio": 9.16,
+          "fin": 9.242
         },
         {
           "texto": "Nvidia,",
-          "inicio": 8.473458,
-          "fin": 8.915916
+          "inicio": 9.3,
+          "fin": 9.822
         },
         {
           "texto": "tuvo",
-          "inicio": 9.236708,
-          "fin": 9.380499
+          "inicio": 9.903,
+          "fin": 10.205
         },
         {
           "texto": "una",
-          "inicio": 9.380541,
-          "fin": 9.546457
+          "inicio": 10.263,
+          "fin": 10.403
         },
         {
           "texto": "relación...",
-          "inicio": 9.568583,
-          "fin": 10.132749
+          "inicio": 10.449,
+          "fin": 11.146
         },
         {
           "texto": "había",
-          "inicio": 10.464583,
-          "fin": 10.730083
+          "inicio": 11.436,
+          "fin": 11.703
         },
         {
           "texto": "sido",
-          "inicio": 10.763291,
-          "fin": 11.006666
+          "inicio": 11.761,
+          "fin": 11.97
         },
         {
           "texto": "reclutada",
-          "inicio": 11.039833,
-          "fin": 11.471249
+          "inicio": 12.028,
+          "fin": 12.609
         },
         {
           "texto": "por",
-          "inicio": 11.537625,
-          "fin": 11.64825
+          "inicio": 12.667,
+          "fin": 12.806
         },
         {
           "texto": "China.",
-          "inicio": 11.714583,
-          "fin": 12.035374
+          "inicio": 12.864,
+          "fin": 13.747
         }
       ]
     },
@@ -300,73 +300,73 @@
       "palabras": [
         {
           "texto": "Jensen",
-          "inicio": 0.095666,
-          "fin": 0.460707
+          "inicio": 0,
+          "fin": 0.372
         },
         {
           "texto": "admitió",
-          "inicio": 0.471791,
-          "fin": 0.870041
+          "inicio": 0.43,
+          "fin": 0.824
         },
         {
           "texto": "la",
-          "inicio": 0.91425,
-          "fin": 0.9585
+          "inicio": 0.929,
+          "fin": 1.022
         },
         {
           "texto": "infidelidad.",
-          "inicio": 0.969583,
-          "fin": 1.622249
+          "inicio": 1.068,
+          "fin": 1.811
         },
         {
           "texto": "Y",
-          "inicio": 2.45575,
-          "fin": 2.54425
+          "inicio": 2.032,
+          "fin": 2.101
         },
         {
           "texto": "el",
-          "inicio": 2.555291,
-          "fin": 2.643791
+          "inicio": 2.159,
+          "fin": 2.229
         },
         {
           "texto": "11",
-          "inicio": 2.677,
-          "fin": 2.909291
+          "inicio": 2.264,
+          "fin": 2.426
         },
         {
           "texto": "de",
-          "inicio": 3.008833,
-          "fin": 3.008833
+          "inicio": 2.485,
+          "fin": 2.554
         },
         {
           "texto": "noviembre...",
-          "inicio": 3.053083,
-          "fin": 3.584041
+          "inicio": 2.601,
+          "fin": 3.297
         },
         {
           "texto": "renunció.",
-          "inicio": 3.827416,
-          "fin": 4.391582
+          "inicio": 4.04,
+          "fin": 4.656
         },
         {
           "texto": "Después",
-          "inicio": 5.254416,
-          "fin": 5.619457
+          "inicio": 5.004,
+          "fin": 5.375
         },
         {
           "texto": "de",
-          "inicio": 5.641583,
-          "fin": 5.696874
+          "inicio": 5.399,
+          "fin": 5.457
         },
         {
           "texto": "33",
-          "inicio": 5.696874,
-          "fin": 6.072985
+          "inicio": 5.526,
+          "fin": 6.072
         },
         {
           "texto": "años.",
-          "inicio": 6.072985,
-          "fin": 6.825207
+          "inicio": 6.13,
+          "fin": 6.78
         }
       ]
     },
@@ -376,123 +376,123 @@
       "palabras": [
         {
           "texto": "Pero",
-          "inicio": 0.102625,
-          "fin": 0.313166
+          "inicio": 0,
+          "fin": 0.255
         },
         {
           "texto": "mirá",
-          "inicio": 0.339458,
-          "fin": 0.602624
+          "inicio": 0.302,
+          "fin": 0.499
         },
         {
           "texto": "esto.",
-          "inicio": 0.65525,
-          "fin": 1.0105
+          "inicio": 0.569,
+          "fin": 1.103
         },
         {
           "texto": "Días",
-          "inicio": 2.039458,
-          "fin": 2.394708
+          "inicio": 1.44,
+          "fin": 1.707
         },
         {
           "texto": "después,",
-          "inicio": 2.39475,
-          "fin": 2.973708
+          "inicio": 1.741,
+          "fin": 2.392
         },
         {
           "texto": "Nvidia",
-          "inicio": 3.184208,
-          "fin": 3.565791
+          "inicio": 2.577,
+          "fin": 3.1
         },
         {
           "texto": "presentó",
-          "inicio": 3.631583,
-          "fin": 4.065791
+          "inicio": 3.158,
+          "fin": 3.692
         },
         {
           "texto": "resultados",
-          "inicio": 4.10525,
-          "fin": 4.671041
+          "inicio": 3.785,
+          "fin": 4.586
         },
         {
           "texto": "RÉCORD:",
-          "inicio": 4.710541,
-          "fin": 5.184207
+          "inicio": 5.05,
+          "fin": 5.735
         },
         {
           "texto": "ciento",
-          "inicio": 5.5,
-          "fin": 5.921041
+          "inicio": 6.072,
+          "fin": 6.502
         },
         {
           "texto": "quince",
-          "inicio": 5.986833,
-          "fin": 6.276291
+          "inicio": 6.56,
+          "fin": 6.861
         },
         {
           "texto": "mil",
-          "inicio": 6.315791,
-          "fin": 6.473666
+          "inicio": 6.92,
+          "fin": 7.059
         },
         {
           "texto": "millones",
-          "inicio": 6.513166,
-          "fin": 6.986832
+          "inicio": 7.129,
+          "fin": 7.558
         },
         {
           "texto": "de",
-          "inicio": 7,
-          "fin": 7.039458
+          "inicio": 7.605,
+          "fin": 7.674
         },
         {
           "texto": "dólares",
-          "inicio": 7.092125,
-          "fin": 7.592125
+          "inicio": 7.721,
+          "fin": 8.162
         },
         {
           "texto": "en",
-          "inicio": 7.657875,
-          "fin": 7.763125
+          "inicio": 8.255,
+          "fin": 8.348
         },
         {
           "texto": "un",
-          "inicio": 7.789458,
-          "fin": 7.921041
+          "inicio": 8.44,
+          "fin": 8.499
         },
         {
           "texto": "trimestre.",
-          "inicio": 7.934208,
-          "fin": 8.526333
+          "inicio": 8.545,
+          "fin": 9.311
         },
         {
           "texto": "El",
-          "inicio": 9.539458,
-          "fin": 9.710499
+          "inicio": 9.648,
+          "fin": 9.834
         },
         {
           "texto": "doble",
-          "inicio": 9.776333,
-          "fin": 10.078958
+          "inicio": 9.892,
+          "fin": 10.17
         },
         {
           "texto": "que",
-          "inicio": 10.157875,
-          "fin": 10.236833
+          "inicio": 10.252,
+          "fin": 10.356
         },
         {
           "texto": "hace",
-          "inicio": 10.25,
-          "fin": 10.486833
+          "inicio": 10.391,
+          "fin": 10.6
         },
         {
           "texto": "un",
-          "inicio": 10.526333,
-          "fin": 10.618458
+          "inicio": 10.658,
+          "fin": 10.728
         },
         {
           "texto": "año.",
-          "inicio": 10.64475,
-          "fin": 11.013166
+          "inicio": 10.774,
+          "fin": 11.517
         }
       ]
     },
@@ -502,88 +502,88 @@
       "palabras": [
         {
           "texto": "Igual,",
-          "inicio": 0.09425,
-          "fin": 0.614166
+          "inicio": 0,
+          "fin": 0.58
         },
         {
           "texto": "la",
-          "inicio": 0.813291,
-          "fin": 0.901749
+          "inicio": 0.766,
+          "fin": 0.871
         },
         {
           "texto": "acción",
-          "inicio": 0.90175,
-          "fin": 1.3
+          "inicio": 0.906,
+          "fin": 1.265
         },
         {
           "texto": "no",
-          "inicio": 1.333166,
-          "fin": 1.421666
+          "inicio": 1.486,
+          "fin": 1.614
         },
         {
           "texto": "paraba",
-          "inicio": 1.488041,
-          "fin": 1.764582
+          "inicio": 1.672,
+          "fin": 1.974
         },
         {
           "texto": "de",
-          "inicio": 1.819916,
-          "fin": 1.875207
+          "inicio": 2.02,
+          "fin": 2.078
         },
         {
           "texto": "caer.",
-          "inicio": 1.930541,
-          "fin": 2.218166
+          "inicio": 2.125,
+          "fin": 2.577
         },
         {
           "texto": "Siete",
-          "inicio": 3.075208,
-          "fin": 3.407083
+          "inicio": 3.042,
+          "fin": 3.39
         },
         {
           "texto": "semanas",
-          "inicio": 3.429208,
-          "fin": 3.805291
+          "inicio": 3.437,
+          "fin": 3.785
         },
         {
           "texto": "seguidas",
-          "inicio": 3.805291,
-          "fin": 4.236707
+          "inicio": 3.808,
+          "fin": 4.249
         },
         {
           "texto": "en",
-          "inicio": 4.236708,
-          "fin": 4.303083
+          "inicio": 4.307,
+          "fin": 4.365
         },
         {
           "texto": "baja...",
-          "inicio": 4.369458,
-          "fin": 4.734499
+          "inicio": 4.423,
+          "fin": 4.888
         },
         {
           "texto": "la",
-          "inicio": 5.033166,
-          "fin": 5.154832
+          "inicio": 5.294,
+          "fin": 5.41
         },
         {
           "texto": "peor",
-          "inicio": 5.232291,
-          "fin": 5.442457
+          "inicio": 5.468,
+          "fin": 5.677
         },
         {
           "texto": "racha",
-          "inicio": 5.475666,
-          "fin": 5.818582
+          "inicio": 5.759,
+          "fin": 6.084
         },
         {
           "texto": "desde",
-          "inicio": 5.85175,
-          "fin": 6.02875
+          "inicio": 6.142,
+          "fin": 6.385
         },
         {
           "texto": "2008.",
-          "inicio": 6.073,
-          "fin": 6.758875
+          "inicio": 6.467,
+          "fin": 7.477
         }
       ]
     },
@@ -593,113 +593,113 @@
       "palabras": [
         {
           "texto": "¿Y",
-          "inicio": 0.097333,
-          "fin": 0.153124
+          "inicio": 0,
+          "fin": 0.302
         },
         {
           "texto": "qué",
-          "inicio": 0.220083,
-          "fin": 0.298208
+          "inicio": 0.406,
+          "fin": 0.511
         },
         {
           "texto": "hizo",
-          "inicio": 0.298208,
-          "fin": 0.532583
+          "inicio": 0.546,
+          "fin": 0.731
         },
         {
           "texto": "el",
-          "inicio": 0.532583,
-          "fin": 0.577208
+          "inicio": 0.755,
+          "fin": 0.801
         },
         {
           "texto": "directorio?",
-          "inicio": 0.621875,
-          "fin": 1.20225
+          "inicio": 0.848,
+          "fin": 1.591
         },
         {
           "texto": "Lo",
-          "inicio": 2.03125,
-          "fin": 2.176333
+          "inicio": 2.229,
+          "fin": 2.357
         },
         {
           "texto": "volvió",
-          "inicio": 2.209833,
-          "fin": 2.499999
+          "inicio": 2.392,
+          "fin": 2.67
         },
         {
           "texto": "a",
-          "inicio": 2.5,
-          "fin": 2.5223329
+          "inicio": 2.717,
+          "fin": 2.74
         },
         {
           "texto": "poner.",
-          "inicio": 2.589291,
-          "fin": 2.924124
+          "inicio": 2.786,
+          "fin": 3.262
         },
         {
           "texto": "El",
-          "inicio": 3.794625,
-          "fin": 3.939708
+          "inicio": 3.518,
+          "fin": 3.657
         },
         {
           "texto": "23",
-          "inicio": 3.962041,
-          "fin": 4.441957
+          "inicio": 3.715,
+          "fin": 4.098
         },
         {
           "texto": "de",
-          "inicio": 4.453125,
-          "fin": 4.49775
+          "inicio": 4.156,
+          "fin": 4.214
         },
         {
           "texto": "noviembre,",
-          "inicio": 4.53125,
-          "fin": 5.044625
+          "inicio": 4.272,
+          "fin": 4.992
         },
         {
           "texto": "Jensen",
-          "inicio": 5.301333,
-          "fin": 5.658458
+          "inicio": 5.097,
+          "fin": 5.503
         },
         {
           "texto": "volvió",
-          "inicio": 5.714291,
-          "fin": 5.970999
+          "inicio": 5.561,
+          "fin": 5.886
         },
         {
           "texto": "como",
-          "inicio": 6.026791,
-          "fin": 6.205374
+          "inicio": 5.956,
+          "fin": 6.2
         },
         {
           "texto": "CEO...",
-          "inicio": 6.238833,
-          "fin": 6.595958
+          "inicio": 6.258,
+          "fin": 6.896
         },
         {
           "texto": "y",
-          "inicio": 6.830375,
-          "fin": 6.886166
+          "inicio": 7.361,
+          "fin": 7.419
         },
         {
           "texto": "la",
-          "inicio": 6.919625,
-          "fin": 6.975416
+          "inicio": 7.523,
+          "fin": 7.581
         },
         {
           "texto": "acción",
-          "inicio": 6.975458,
-          "fin": 7.310291
+          "inicio": 7.605,
+          "fin": 7.918
         },
         {
           "texto": "se",
-          "inicio": 7.332583,
-          "fin": 7.410708
+          "inicio": 7.976,
+          "fin": 8.057
         },
         {
           "texto": "disparó.",
-          "inicio": 7.477666,
-          "fin": 7.868291
+          "inicio": 8.092,
+          "fin": 9.102
         }
       ]
     },
@@ -709,83 +709,83 @@
       "palabras": [
         {
           "texto": "Pero",
-          "inicio": 0.09425,
-          "fin": 0.282291
+          "inicio": 0,
+          "fin": 0.255
         },
         {
           "texto": "duró",
-          "inicio": 0.3155,
-          "fin": 0.53675
+          "inicio": 0.313,
+          "fin": 0.511
         },
         {
           "texto": "poco.",
-          "inicio": 0.603083,
-          "fin": 0.912833
+          "inicio": 0.569,
+          "fin": 1.08
         },
         {
           "texto": "El",
-          "inicio": 1.736708,
-          "fin": 1.880499
+          "inicio": 1.265,
+          "fin": 1.382
         },
         {
           "texto": "1",
-          "inicio": 1.913708,
-          "fin": 2.068583
+          "inicio": 1.428,
+          "fin": 1.533
         },
         {
           "texto": "de",
-          "inicio": 2.146,
-          "fin": 2.146
+          "inicio": 1.614,
+          "fin": 1.672
         },
         {
           "texto": "diciembre",
-          "inicio": 2.223458,
-          "fin": 2.654874
+          "inicio": 1.707,
+          "fin": 2.229
         },
         {
           "texto": "lo",
-          "inicio": 2.688041,
-          "fin": 2.743332
+          "inicio": 2.264,
+          "fin": 2.345
         },
         {
           "texto": "interrogaron",
-          "inicio": 2.754416,
-          "fin": 3.329624
+          "inicio": 2.392,
+          "fin": 3.077
         },
         {
           "texto": "en",
-          "inicio": 3.35175,
-          "fin": 3.418125
+          "inicio": 3.158,
+          "fin": 3.309
         },
         {
           "texto": "el",
-          "inicio": 3.44025,
-          "fin": 3.539791
+          "inicio": 3.367,
+          "fin": 3.437
         },
         {
           "texto": "Congreso",
-          "inicio": 3.573,
-          "fin": 3.993333
+          "inicio": 3.495,
+          "fin": 3.994
         },
         {
           "texto": "durante",
-          "inicio": 4.037625,
-          "fin": 4.347375
+          "inicio": 4.04,
+          "fin": 4.4
         },
         {
           "texto": "casi",
-          "inicio": 4.413708,
-          "fin": 4.634958
+          "inicio": 4.458,
+          "fin": 4.725
         },
         {
           "texto": "doce",
-          "inicio": 4.679208,
-          "fin": 4.944708
+          "inicio": 4.772,
+          "fin": 5.004
         },
         {
           "texto": "horas.",
-          "inicio": 4.988958,
-          "fin": 5.376124
+          "inicio": 5.039,
+          "fin": 5.666
         }
       ]
     },
@@ -795,83 +795,83 @@
       "palabras": [
         {
           "texto": "Y",
-          "inicio": 0.102625,
-          "fin": 0.221041
+          "inicio": 0,
+          "fin": 0.104
         },
         {
           "texto": "según",
-          "inicio": 0.247375,
-          "fin": 0.563166
+          "inicio": 0.197,
+          "fin": 0.464
         },
         {
           "texto": "los",
-          "inicio": 0.576333,
-          "fin": 0.707916
+          "inicio": 0.488,
+          "fin": 0.615
         },
         {
           "texto": "legisladores,",
-          "inicio": 0.734208,
-          "fin": 1.655249
+          "inicio": 0.65,
+          "fin": 1.66
         },
         {
           "texto": "admitió",
-          "inicio": 1.90525,
-          "fin": 2.418416
+          "inicio": 1.916,
+          "fin": 2.403
         },
         {
           "texto": "que",
-          "inicio": 2.497375,
-          "fin": 2.55
+          "inicio": 2.485,
+          "fin": 2.566
         },
         {
           "texto": "algunos",
-          "inicio": 2.55,
-          "fin": 2.931583
+          "inicio": 2.601,
+          "fin": 3.007
         },
         {
           "texto": "chips",
-          "inicio": 3.010541,
-          "fin": 3.273707
+          "inicio": 3.077,
+          "fin": 3.355
         },
         {
           "texto": "terminaron",
-          "inicio": 3.313166,
-          "fin": 3.839499
+          "inicio": 3.402,
+          "fin": 3.982
         },
         {
           "texto": "en",
-          "inicio": 3.865791,
-          "fin": 4.036832
+          "inicio": 4.04,
+          "fin": 4.098
         },
         {
           "texto": "China.",
-          "inicio": 4.036833,
-          "fin": 4.444708
+          "inicio": 4.18,
+          "fin": 4.714
         },
         {
           "texto": "Él",
-          "inicio": 5.460541,
-          "fin": 5.631582
+          "inicio": 5.05,
+          "fin": 5.248
         },
         {
           "texto": "niega",
-          "inicio": 5.671041,
-          "fin": 5.947374
+          "inicio": 5.317,
+          "fin": 5.735
         },
         {
           "texto": "haber",
-          "inicio": 5.947375,
-          "fin": 6.184208
+          "inicio": 5.759,
+          "fin": 5.968
         },
         {
           "texto": "compartido",
-          "inicio": 6.236833,
-          "fin": 6.749999
+          "inicio": 6.037,
+          "fin": 6.606
         },
         {
           "texto": "secretos.",
-          "inicio": 6.776333,
-          "fin": 7.526333
+          "inicio": 6.664,
+          "fin": 7.755
         }
       ]
     },
@@ -881,113 +881,113 @@
       "palabras": [
         {
           "texto": "Esta",
-          "inicio": 0.1,
-          "fin": 0.3875
+          "inicio": 0,
+          "fin": 0.313
         },
         {
           "texto": "semana,",
-          "inicio": 0.4125,
-          "fin": 0.95
+          "inicio": 0.36,
+          "fin": 0.871
         },
         {
           "texto": "la",
-          "inicio": 1.1875,
-          "fin": 1.275
+          "inicio": 0.917,
+          "fin": 1.01
         },
         {
           "texto": "acción",
-          "inicio": 1.275,
-          "fin": 1.7125
+          "inicio": 1.045,
+          "fin": 1.393
         },
         {
           "texto": "quedó",
-          "inicio": 1.7375,
-          "fin": 1.9375
+          "inicio": 1.463,
+          "fin": 1.73
         },
         {
           "texto": "más",
-          "inicio": 1.975,
-          "fin": 2.175
+          "inicio": 1.811,
+          "fin": 2.067
         },
         {
           "texto": "de",
-          "inicio": 2.2,
-          "fin": 2.275
+          "inicio": 2.101,
+          "fin": 2.171
         },
         {
           "texto": "un",
-          "inicio": 2.3,
-          "fin": 2.475
+          "inicio": 2.264,
+          "fin": 2.345
         },
         {
           "texto": "tercio",
-          "inicio": 2.4875,
-          "fin": 2.8
+          "inicio": 2.438,
+          "fin": 2.821
         },
         {
           "texto": "abajo",
-          "inicio": 2.8,
-          "fin": 3.15
+          "inicio": 2.868,
+          "fin": 3.216
         },
         {
           "texto": "de",
-          "inicio": 3.2,
-          "fin": 3.25
+          "inicio": 3.262,
+          "fin": 3.32
         },
         {
           "texto": "su",
-          "inicio": 3.275,
-          "fin": 3.4
+          "inicio": 3.367,
+          "fin": 3.471
         },
         {
           "texto": "máximo.",
-          "inicio": 3.425,
-          "fin": 3.9375
+          "inicio": 3.529,
+          "fin": 4.145
         },
         {
           "texto": "¿Comprás",
-          "inicio": 4.8875,
-          "fin": 5.3375
+          "inicio": 4.319,
+          "fin": 5.039
         },
         {
           "texto": "o",
-          "inicio": 5.35,
-          "fin": 5.4125
+          "inicio": 5.19,
+          "fin": 5.283
         },
         {
           "texto": "te",
-          "inicio": 5.4875,
-          "fin": 5.55
+          "inicio": 5.352,
+          "fin": 5.433
         },
         {
           "texto": "alejás?",
-          "inicio": 5.55,
-          "fin": 6.1625
+          "inicio": 5.468,
+          "fin": 6.142
         },
         {
           "texto": "Te",
-          "inicio": 7.0875,
-          "fin": 7.2
+          "inicio": 6.42,
+          "fin": 6.548
         },
         {
           "texto": "leo",
-          "inicio": 7.2375,
-          "fin": 7.5
+          "inicio": 6.606,
+          "fin": 6.745
         },
         {
           "texto": "en",
-          "inicio": 7.5125,
-          "fin": 7.5875
+          "inicio": 6.769,
+          "fin": 6.815
         },
         {
           "texto": "los",
-          "inicio": 7.5875,
-          "fin": 7.75
+          "inicio": 6.838,
+          "fin": 6.931
         },
         {
           "texto": "comentarios.",
-          "inicio": 7.7625,
-          "fin": 8.5875
+          "inicio": 6.978,
+          "fin": 7.848
         }
       ]
     }
