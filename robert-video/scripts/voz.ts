@@ -61,10 +61,16 @@ for (const [i, f] of g.frases.entries()) {
     const { audio_base64, alignment: al } = await tts(i, f, speed, texto);
     const mp3 = join(dir, `${String(f.id).padStart(2, "0")}.raw.mp3`);
     writeFileSync(mp3, Buffer.from(audio_base64, "base64"));
-    // primer/último carácter que no es espacio ni puntuación pura
-    const idx = al.characters.map((c, k) => (/[\p{L}\p{N}]/u.test(c) ? k : -1)).filter((k) => k >= 0);
-    const hablaIni = al.character_start_times_seconds[idx[0]];
-    const hablaFin = al.character_end_times_seconds[idx[idx.length - 1]];
+    // bordes REALES del habla medidos sobre el audio (los tiempos por carácter se corren con «…» y pausas)
+    const pcm = execFileSync("ffmpeg", ["-v", "error", "-i", mp3, "-f", "f32le", "-ac", "1", "-ar", "48000", "-"], { maxBuffer: 1 << 28 });
+    const x = new Float32Array(pcm.buffer, pcm.byteOffset, Math.floor(pcm.byteLength / 4));
+    const UMBRAL = 0.01;
+    const vent = 240; // 5 ms
+    const activo = (i: number) => { let m = 0; for (let k = i; k < Math.min(x.length, i + vent); k++) m = Math.max(m, Math.abs(x[k])); return m > UMBRAL; };
+    let a0 = 0; while (a0 < x.length && !activo(a0)) a0 += vent;
+    let a1 = x.length - vent; while (a1 > 0 && !activo(a1)) a1 -= vent;
+    const hablaIni = a0 / 48000;
+    const hablaFin = (a1 + vent) / 48000;
     const dur = hablaFin - hablaIni;
     const entra = dur <= ventana - 0.05;
     console.log(`  frase ${f.id} «${texto}» speed ${speed.toFixed(2)} → habla ${dur.toFixed(2)} s (ventana ${ventana.toFixed(2)} s) ${entra ? "ENTRA" : "no entra"}`);

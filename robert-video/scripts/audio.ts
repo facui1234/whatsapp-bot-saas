@@ -225,24 +225,27 @@ function reverb(inp: Estereo, mezcla = 1): Estereo {
 // ───────────── MÚSICA ─────────────
 const musica = bus();
 const send = bus(); // lo que va a la reverb
-const CAMBIO = 2.25; // la esfera llega: tenso → luminoso
+const CAMBIO = T.esfera; // la esfera llega: tenso → luminoso
+const FIN_MUSICA = DURACION_S - 0.8;
 const ACORDES: { t: number; raiz: number; notas: number[] }[] = [
   { t: CAMBIO, raiz: 36, notas: [60, 64, 67, 71] }, // C maj7
-  { t: 4.0, raiz: 41, notas: [53, 57, 60, 64] }, // F maj7
-  { t: 6.0, raiz: 43, notas: [55, 59, 62, 69] }, // G add9
-  { t: 8.0, raiz: 45, notas: [57, 60, 64, 67] }, // Am7
-  { t: 10.0, raiz: 41, notas: [53, 57, 60, 64] }, // F maj7
-  { t: 12.0, raiz: 36, notas: [60, 64, 67, 71, 76] }, // C maj7 (se sostiene)
+  { t: T.chat, raiz: 41, notas: [53, 57, 60, 64] }, // F maj7
+  { t: 8.0, raiz: 43, notas: [55, 59, 62, 69] }, // G add9
+  { t: 10.0, raiz: 45, notas: [57, 60, 64, 67] }, // Am7
+  { t: T.titulos[0] + 1, raiz: 41, notas: [53, 57, 60, 64] }, // F maj7
+  { t: T.logo, raiz: 43, notas: [55, 59, 62, 69] }, // G add9 (llega el logo)
+  { t: T.cierre, raiz: 36, notas: [60, 64, 67, 71, 76] }, // C maj7 (se sostiene)
 ];
+const acordeEn = (t: number) => [...ACORDES].reverse().find((a) => t + 0.01 >= a.t) ?? ACORDES[0];
 // tensión: Am hueco con deriva lenta + latido + riser
 for (const [f, g] of [[midi(33), 0.5], [midi(40), 0.35], [midi(45), 0.25]] as [number, number][]) {
-  const b = pad(f, CAMBIO + 0.1, 160, 520, 0.6, 0.5);
+  const b = pad(f, CAMBIO + 0.1, 160, 520, 0.8, 0.5);
   poner(musica, 0, b, g, -0.1);
   poner(send, 0, b, g * 0.3, 0.1);
 }
 {
-  // riser de ruido de 1,2 a 2,25 s
-  const n = Math.round(1.1 * SR);
+  const dur = 1.3;
+  const n = Math.round(dur * SR);
   const r = new Float32Array(n);
   let lo = 0, bp = 0;
   for (let i = 0; i < n; i++) {
@@ -253,18 +256,15 @@ for (const [f, g] of [[midi(33), 0.5], [midi(40), 0.35], [midi(45), 0.25]] as [n
     lo += f * bp;
     r[i] = bp * p ** 2.2 * 0.5;
   }
-  poner(musica, 1.15, r, 0.5);
+  poner(musica, CAMBIO - dur + 0.05, r, 0.5);
 }
-for (let k = 0; t0Beat(k) < CAMBIO - 0.05; k++) poner(musica, t0Beat(k), bombo(), 0.18 + 0.1 * k, 0);
-function t0Beat(k: number) {
-  return 0.5 + k * BEAT;
-}
+for (let k = 0, t = 0.5; t < CAMBIO - 0.05; k++, t += BEAT) poner(musica, t, bombo(), 0.18 + 0.05 * k, 0);
 
 // luminoso
 ACORDES.forEach((a, i) => {
   const fin = i + 1 < ACORDES.length ? ACORDES[i + 1].t : DURACION_S + 0.5;
   const dur = fin - a.t + 0.25;
-  const abre = a.t >= 8.0;
+  const abre = a.t >= T.titulos[0];
   for (const nota of a.notas) {
     const b = pad(midi(nota), dur, abre ? 700 : 480, abre ? 2200 : 1500, 0.4, 0.8);
     poner(musica, a.t, b, 0.2, (nota % 5) / 5 - 0.4);
@@ -272,30 +272,28 @@ ACORDES.forEach((a, i) => {
   }
 });
 // bajo (patrón sincopado x..x..x.) y bombo
-for (let bar = 0; bar < 8; bar++) {
+for (let bar = 0; bar * 4 * BEAT < FIN_MUSICA; bar++) {
   const tb = bar * 4 * BEAT;
-  const acorde = [...ACORDES].reverse().find((a) => tb + 0.01 >= a.t) ?? ACORDES[0];
-  for (const off of [0, 3 * BEAT / 2, 3 * BEAT]) {
+  for (const off of [0, (3 * BEAT) / 2, 3 * BEAT]) {
     const t = tb + off;
-    if (t < CAMBIO - 0.01 || t >= 14.3) continue;
-    const ac = [...ACORDES].reverse().find((a) => t + 0.01 >= a.t) ?? acorde;
-    poner(musica, t, bajo(midi(ac.raiz)), t >= 12.5 ? 0.35 : 0.6);
+    if (t < CAMBIO - 0.01 || t >= FIN_MUSICA) continue;
+    const ac = acordeEn(t);
+    poner(musica, t, bajo(midi(ac.raiz)), t >= T.cierre + 1 ? 0.35 : 0.6);
     poner(musica, t, bajo(midi(ac.raiz + 12), 0.3), 0.12);
   }
 }
-poner(musica, CAMBIO, bajo(midi(36)), 0.6);
-for (let t = 2.5; t < 14.2; t += BEAT) {
-  const g = t < 8 ? 0.5 : t < 12.5 ? 0.62 : 0.3;
-  if (t >= CAMBIO - 0.01) poner(musica, t, bombo(), g);
+for (let t = CAMBIO; t < FIN_MUSICA - 0.5; t += BEAT) {
+  const g = t < T.chat ? 0.45 : t < T.titulos[0] ? 0.5 : t < T.cierre ? 0.62 : 0.3;
+  poner(musica, t, bombo(), g);
 }
-// hats a contratiempo desde 4,0
-for (let t = 4.0 + BEAT / 2; t < 12.5; t += BEAT) poner(musica, t, hat(), t < 8 ? 0.1 : 0.14, 0.25);
-// arpegio en corcheas desde 6,0
-for (let k = 0, t = 6.0; t < 14.0; k++, t += BEAT / 2) {
-  const ac = [...ACORDES].reverse().find((a) => t + 0.01 >= a.t)!;
+// hats a contratiempo desde que entra el chat
+for (let t = T.chat + BEAT / 2; t < T.cierre; t += BEAT) poner(musica, t, hat(), t < T.titulos[0] ? 0.1 : 0.14, 0.25);
+// arpegio en corcheas desde 8,0
+for (let k = 0, t = 8.0; t < FIN_MUSICA; k++, t += BEAT / 2) {
+  const ac = acordeEn(t);
   const seq = [0, 1, 2, 3, 2, 1];
   const nota = ac.notas[seq[k % seq.length] % ac.notas.length] + 12;
-  const g = t < 8 ? 0.1 : t < 12.5 ? 0.16 : 0.09;
+  const g = t < T.titulos[0] ? 0.1 : t < T.cierre ? 0.16 : 0.09;
   const p = pluck(midi(nota));
   poner(musica, t, p, g, ((k % 4) - 1.5) / 3);
   poner(send, t, p, g * 0.6, 0);
@@ -307,7 +305,7 @@ for (let k = 0, t = 6.0; t < 14.0; k++, t += BEAT / 2) {
     musica.L[i] += rv.L[i];
     musica.R[i] += rv.R[i];
   }
-  const f0 = 14.2 * SR;
+  const f0 = (DURACION_S - 0.8) * SR;
   for (let i = Math.floor(f0); i < N; i++) {
     const g = Math.max(0, 1 - (i - f0) / (N - f0));
     musica.L[i] *= g;
@@ -321,15 +319,15 @@ const sfxSend = bus();
 T.notifs.forEach((t, i) => poner(sfx, t, golpe(200 - i * 10, 85), 0.55 + i * 0.05, -0.3 + i * 0.2));
 poner(sfx, T.esfera, pop(380, 900, 0.2), 0.5);
 {
-  const w = whoosh(0.8, 300, 3200);
-  poner(sfx, 2.35, w, 0.9, -0.2);
-  poner(sfxSend, 2.35, w, 0.4);
+  const w = whoosh(1.0, 300, 3200);
+  poner(sfx, T.absorbe + 0.1, w, 0.9, -0.2);
+  poner(sfxSend, T.absorbe + 0.1, w, 0.4);
 }
-poner(sfx, 3.05, sub(0.6), 0.55);
+poner(sfx, T.absorbe + 0.85, sub(0.6), 0.55);
 {
   const c = campana(midi(84), 1.2);
-  poner(sfx, 3.0, c, 0.1, 0.2);
-  poner(sfxSend, 3.0, c, 0.12);
+  poner(sfx, T.absorbe + 0.8, c, 0.1, 0.2);
+  poner(sfxSend, T.absorbe + 0.8, c, 0.12);
 }
 poner(sfx, T.burbuja1, pop(500, 760), 0.6, -0.35);
 for (let k = 0; k < 10; k++) poner(sfx, T.razon + k * 0.05, tick(2300 + (k % 3) * 300), 0.28, -0.3);
@@ -339,15 +337,16 @@ poner(sfx, T.burbuja3, pop(500, 760), 0.6, -0.35);
   poner(sfx, T.pastilla, pop(700, 1100), 0.5, 0);
   const d1 = campana(midi(88), 0.9);
   const d2 = campana(midi(93), 1.1);
-  poner(sfx, T.pastilla + 0.02, d1, 0.2, 0);
-  poner(sfx, T.pastilla + 0.11, d2, 0.22, 0);
-  poner(sfxSend, T.pastilla + 0.02, d1, 0.15);
-  poner(sfxSend, T.pastilla + 0.11, d2, 0.15);
+  // las campanitas esperan a que termine «…como vos» (la voz 4 termina ~10,7 s)
+  poner(sfx, T.pastilla + 0.3, d1, 0.2, 0);
+  poner(sfx, T.pastilla + 0.39, d2, 0.22, 0);
+  poner(sfxSend, T.pastilla + 0.3, d1, 0.15);
+  poner(sfxSend, T.pastilla + 0.39, d2, 0.15);
 }
 T.titulos.forEach((t, i) => poner(sfx, t, tick(1500 - i * 120), 0.45));
 {
-  // logo: acorde de campanas (Fmaj9) + whoosh suave del barrido
-  [77, 81, 84, 88].forEach((n, i) => {
+  // logo: acorde de campanas (G add9) + sub + whoosh suave del barrido
+  [79, 83, 86, 93].forEach((n, i) => {
     const c = campana(midi(n), 2.2);
     poner(sfx, T.logo + i * 0.035, c, 0.2, (i - 1.5) / 3);
     poner(sfxSend, T.logo + i * 0.035, c, 0.2);
@@ -474,9 +473,9 @@ const prev = bus();
 const relPrev = 1 / gVoz; // vista previa: voz cruda + música/efectos a escala equivalente
 for (let i = 0; i < N; i++) {
   for (const ch of ["L", "R"] as const) {
-    mixCon[ch][i] = voz[i] * gVoz + mus(i, ch, true) + sfx[ch][i] * gSfx;
+    mixCon[ch][i] = voz[i] * gVoz + mus(i, ch, true) + sfx[ch][i] * gSfx * duck[i] ** (6 / 5); // efectos −6 dB bajo la voz
     mixSin[ch][i] = mus(i, ch, false) + sfx[ch][i] * gSfx;
-    prev[ch][i] = (mus(i, ch, true) + sfx[ch][i] * gSfx) * relPrev;
+    prev[ch][i] = (mus(i, ch, true) + sfx[ch][i] * gSfx * duck[i] ** (6 / 5)) * relPrev;
   }
 }
 // la vista previa no debe pasar de 0 dBFS

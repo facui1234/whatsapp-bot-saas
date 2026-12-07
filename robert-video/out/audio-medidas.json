@@ -1,17 +1,17 @@
 {
   "conVoz": {
-    "I": -16,
-    "LRA": 4.4,
+    "I": -16.2,
+    "LRA": 4.2,
     "TP": -3
   },
   "sinVoz": {
     "I": -16,
-    "LRA": 1.5,
+    "LRA": 1.7,
     "TP": -3
   },
   "ganancias": {
-    "vozDB": 6.100000000000001,
-    "musicaDB": -13.1
+    "vozDB": 8.2,
+    "musicaDB": -12.9
   },
   "duckingDB": -5
 }

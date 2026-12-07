@@ -40,14 +40,15 @@ export const Apertura: React.FC = () => {
 
   // esfera
   const aparece = prog(frame, T.esfera, 0.25);
-  const crece = prog(frame, T.absorbe, 0.9);
+  const crece = prog(frame, T.absorbe, 1.4);
   const pulsos = NOTIFS.reduce((acc, _, i) => {
-    const tc = T.absorbe + 0.45 + i * 0.07;
+    const tc = T.absorbe + 0.7 + i * 0.1;
     const d = t - tc;
     return acc + (d > 0 && d < 0.35 ? 0.028 * Math.sin((d / 0.35) * Math.PI) : 0);
   }, 0);
-  const escala = (0.06 + 0.2 * aparece + 0.74 * crece) * (1 + pulsos);
-  const brillo = prog(frame, T.absorbe + 0.2, 0.9);
+  const respira = t > T.absorbe + 1.6 ? 0.014 * Math.sin((t - T.absorbe - 1.6) * Math.PI) : 0; // respiración suave mientras habla
+  const escala = (0.06 + 0.2 * aparece + 0.74 * crece) * (1 + pulsos + respira);
+  const brillo = prog(frame, T.absorbe + 0.2, 1.3);
 
   return (
     <div style={{ position: "absolute", inset: 0, background: fondo, overflow: "hidden" }}>
@@ -119,7 +120,7 @@ export const Apertura: React.FC = () => {
         const x0 = SAFE.side;
         // absorción hacia el centro de la esfera
         const orden = NOTIFS.length - 1 - i; // la de arriba (más nueva) sale primero
-        const a = prog(frame, T.absorbe + orden * 0.07, 0.6);
+        const a = prog(frame, T.absorbe + orden * 0.1, 0.8);
         const cx = x0 + 450;
         const cy = y0 + CARD_H / 2;
         const px = cx + (SX - cx) * a;

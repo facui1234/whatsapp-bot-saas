@@ -8,7 +8,7 @@ import { mkdirSync } from "node:fs";
 import path from "node:path";
 
 const raiz = path.resolve(import.meta.dirname, "..");
-const tiempos = (process.argv[2] ?? "1.0,3.0,5.9,7.4,9.0,11.8,14.0").split(",").map(Number);
+const tiempos = (process.argv[2] ?? "1.5,4.2,7.9,10.9,12.5,15.2,18.5").split(",").map(Number);
 const carpeta = process.argv[3] ?? "out/stills";
 const escala = carpeta.startsWith(".qa") ? 0.5 : 1;
 const out = path.join(raiz, carpeta);
